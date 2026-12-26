@@ -1,0 +1,3 @@
+name = "Arkham Dual Screen"
+description = "Sends Batman: Arkham City state to DroidDeck on 127.0.0.1 and takes touch commands"
+version = "0.1.0"

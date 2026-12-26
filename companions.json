@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "packages": [
+    {
+      "id": "arkham-city-dual-screen",
+      "name": "Arkham City Dual Screen",
+      "version": "1.0.0",
+      "author": "DroidDeck (page and mod); Team-BmSDK (BmSDK)",
+      "description": "Health, XP, upgrades, Riddler progress, real objective text, gadgets and a live map of Arkham City on the bottom screen, with marker filters and tap-to-mark waypoints. Covers the main story, Catwoman and Harley Quinn's Revenge.",
+      "games": [
+        200260
+      ],
+      "gameNames": {
+        "200260": "Batman: Arkham City - Game of the Year Edition"
+      },
+      "permissions": [
+        "commands",
+        "game-files:read"
+      ],
+      "url": "https://github.com/manu0623/DroidDeckDualCompanions/releases/download/arkham-city-dual-screen-1.0.0/arkham-city-dual-screen-1.0.0.ddcompanion",
+      "sha256": "951c1e873ba0ab807517203f3dc36f95edb2469bf565a214d66d5580982f166d",
+      "size": 982258,
+      "screenshot": "screenshots/arkham-city-dual-screen.png"
+    }
+  ]
+}

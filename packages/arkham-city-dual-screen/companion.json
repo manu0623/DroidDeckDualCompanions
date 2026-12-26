@@ -1,0 +1,42 @@
+{
+  "format": 1,
+  "id": "arkham-city-dual-screen",
+  "name": "Arkham City Dual Screen",
+  "version": "1.0.0",
+  "author": "DroidDeck (page and mod); Team-BmSDK (BmSDK)",
+  "description": "Health, XP, upgrades, Riddler progress, real objective text, gadgets and a live map of Arkham City on the bottom screen, with marker filters and tap-to-mark waypoints. Covers the main story, Catwoman and Harley Quinn's Revenge.",
+  "games": [
+    {
+      "steam": 200260
+    }
+  ],
+  "page": "page/index.html",
+  "link": {
+    "listen": "tcp://127.0.0.1:24720",
+    "framing": "lines",
+    "token": true
+  },
+  "install": {
+    "downloads": [
+      {
+        "url": "https://github.com/Team-BmSDK/BmSDK-AC/releases/download/v0.22.0/BmSDK-AC-v0.22.0.zip",
+        "sha256": "999cf0d970922bea5414a208c3856854262df21de8b176997cd32ebd47b2c8f9",
+        "unzip": true,
+        "ifMissing": "Binaries/Win32/plugins/BmSDK.Host.asi"
+      }
+    ],
+    "files": [
+      {
+        "from": "game/BmGame/Mods/arkham-dual-screen",
+        "to": "BmGame/Mods/arkham-dual-screen"
+      }
+    ],
+    "env": {
+      "WINEDLLOVERRIDES": "mscoree=b"
+    }
+  },
+  "permissions": [
+    "commands",
+    "game-files:read"
+  ]
+}

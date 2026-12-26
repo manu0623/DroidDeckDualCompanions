@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+  <title>Arkham City Dual Screen</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="/droiddeck/bridge.js"></script>
+</head>
+<body>
+  <div id="waiting" class="overlay">
+    <div class="emblem" aria-hidden="true">
+      <svg viewBox="0 0 64 24" width="72" height="27"><path fill="currentColor" d="M32 3c1.6 0 2.6 1.4 3 3 2.4-.8 4-2.6 4.6-5 .8 2.8 2.6 4.6 5.4 5.4-.6 2.4-2.2 4.2-4.6 5 3.4 1 7 3.6 8.6 7.6-4-.8-8.6-.6-13-2.4 1.6 2 3 4.2 3.4 7-2-1.4-3.4-3.2-4.2-5.2-.8 1.2-2 2.4-3.2 3.6-.2-1.8-1.2-3.4-2.4-4.6-1.2 1.2-2.2 2.8-2.4 4.6-1.2-1.2-2.4-2.4-3.2-3.6-.8 2-2.2 3.8-4.2 5.2.4-2.8 1.8-5 3.4-7-4.4 1.8-9 1.6-13 2.4 1.6-4 5.2-6.6 8.6-7.6-2.4-.8-4-2.6-4.6-5 2.8-.8 4.6-2.6 5.4-5.4.6 2.4 2.2 4.2 4.6 5 .4-1.6 1.4-3 3-3z"/></svg>
+    </div>
+    <div class="big" id="waiting-title">Waiting for Arkham City</div>
+    <div class="small" id="waiting-hint">Start the game. This page connects once Batman is in the city.</div>
+    <ul id="setup" hidden></ul>
+  </div>
+
+  <main id="app" hidden>
+    <header>
+      <div class="top">
+        <span id="area">Gotham City</span>
+        <span id="combat" hidden>In combat</span>
+        <span id="level" class="badge">Level –</span>
+      </div>
+      <div class="bars">
+        <div class="bar health"><em id="hp-bar"></em><span id="hp-text">– / –</span></div>
+        <div class="bar xp"><em id="xp-bar"></em><span id="xp-text">– / –</span></div>
+      </div>
+      <div class="chips">
+        <span id="points" class="chip gold">Upgrade points: –</span>
+        <span id="story" class="chip">Story: –</span>
+        <span id="time" class="chip">–</span>
+      </div>
+    </header>
+
+    <nav id="tabs">
+      <button data-tab="status">Status</button>
+      <button data-tab="map" class="on">Map</button>
+      <button data-tab="gadgets">Gadgets</button>
+    </nav>
+
+    <section id="status" class="tab">
+      <div class="objectives">
+        <div class="obj"><span class="label">Primary</span><b id="primary">–</b></div>
+        <div class="obj"><span class="label">Side</span><b id="side">–</b></div>
+      </div>
+      <div class="tiles">
+        <div class="tile riddler">
+          <span class="t">Riddler</span>
+          <div class="row"><span>Trophies</span><b id="trophies">–</b></div>
+          <div class="row"><span>Riddles</span><b id="riddles">–</b></div>
+          <div class="row"><span>Progress</span><b id="riddler-progress">–</b></div>
+        </div>
+        <div class="tile">
+          <span class="t">Collectibles</span>
+          <div class="row"><span>Found</span><b id="pickups">–</b></div>
+          <div class="row"><span>Reveals left</span><b id="reveals">–</b></div>
+        </div>
+        <div class="tile">
+          <span class="t">Batman</span>
+          <div class="row"><span>Ballistic armour</span><b id="ballistic">–</b></div>
+          <div class="row"><span>Melee armour</span><b id="melee">–</b></div>
+          <div class="row"><span>Upgrades bought</span><b id="bought">–</b></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="map" class="tab on">
+      <div id="map-bar">
+        <div id="map-views">
+          <button data-mapview="area" class="on">Full</button>
+          <button data-mapview="near">Near</button>
+        </div>
+        <span id="map-label">–</span>
+        <button id="map-full-btn" aria-label="Toggle full screen map">Full screen</button>
+        <div id="map-legend">
+          <span><img src="icons/map/pickup.png" alt="">Trophy</span>
+          <span><img src="icons/map/riddle.png" alt="">Riddle</span>
+          <span><img src="icons/map/breakable.png" alt="">Breakable</span>
+          <span><i style="background:#5aa7e8"></i>Camera</span>
+          <span><img src="icons/map/cw.png" alt="">Catwoman</span>
+          <span><img src="icons/map/objective.png" alt="">Objective</span>
+          <span><i style="background:#cfd6de"></i>Other</span>
+        </div>
+      </div>
+      <div id="map-wrap">
+        <canvas id="map-canvas"></canvas>
+        <div id="map-empty" hidden></div>
+        <div id="map-sel" hidden>
+          <div class="ms-info">
+            <b id="map-sel-name">–</b>
+            <span id="map-sel-kind">–</span>
+          </div>
+          <button id="map-sel-mark">Mark in game</button>
+          <button id="map-sel-clear">Clear</button>
+          <button id="map-sel-close" aria-label="Close marker details">×</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="gadgets" class="tab">
+      <div id="gadget-grid"></div>
+      <div id="gadget-empty" class="empty" hidden>No gadgets yet. They appear as Batman finds them.</div>
+    </section>
+
+    <footer>
+      <button id="detective" class="action">Detective Mode</button>
+      <span id="slot" class="slot"></span>
+    </footer>
+  </main>
+  <div id="toast" hidden></div>
+  <script src="app.js"></script>
+</body>
+</html>
