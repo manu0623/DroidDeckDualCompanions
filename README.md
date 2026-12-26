@@ -45,6 +45,10 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Start a new folder `packages/<new-game-i
 
 A package's `companion.json` says which page to show, what to install, which permissions it needs and how it links to the game. `companions.json` lets DroidDeck find and verify each `.ddcompanion` download. The format is described in DroidDeck's [`docs/development/bottom-screen-companion-api.md`](https://github.com/Droid-Deck/DroidDeck/blob/main/docs/development/bottom-screen-companion-api.md#companion-packages).
 
+## Support
+
+If you like these companions and want to support my work, visit my [Ko-fi page](https://ko-fi.com/manu0623).
+
 ## Credits
 
 - [BmSDK AC](https://github.com/Team-BmSDK/BmSDK-AC) by Team-BmSDK, MIT licence. It is not bundled here; DroidDeck downloads it from its official release.
