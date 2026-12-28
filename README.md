@@ -2,7 +2,7 @@
 
 Companion pages (apps) for PC games on the bottom screen of dual-screen handhelds (AYN Thor, Retroid Pocket Duo), running inside [DroidDeck](https://github.com/Droid-Deck/DroidDeck).
 
-This repository holds my collection of DroidDeck companion apps. Each game has its own folder under `packages/`, with its own page, manifest and optional game mod. Arkham City is the first companion; more games can be added in the same way.
+This repository holds my collection of DroidDeck companion apps. 
 
 ## Companions
 
@@ -23,9 +23,7 @@ Cagney Carnation on the top screen and the live boss guide on the bottom screen 
 
 1. Download the companion's `.ddcompanion` package from its GitHub release and install it in DroidDeck, or push a built package with `droiddeckctl companion push`.
 2. Start the game and open the bottom screen's **Companion** panel in DroidDeck.
-3. DroidDeck fetches and sets up what the game needs (mod files, env) and takes it out again when you turn the package off.
-
-Each companion has a `.ddcompanion` package in a GitHub release. `companions.json` lists the packages, their download links, sha256 and size, and their Steam game ids. The repository uses the same package and catalog format as DroidDeck.
+3. DroidDeck fetches and sets up what the game needs (mod files, env).
 
 ## Repository layout
 
