@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cuphead Dual Screen Companion</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23c8322b'/%3E%3Ccircle cx='32' cy='30' r='18' fill='%23f3e2bd' stroke='%231a1410' stroke-width='4'/%3E%3Ccircle cx='24' cy='28' r='3' fill='%231a1410'/%3E%3Ccircle cx='40' cy='28' r='3' fill='%231a1410'/%3E%3Cpath d='M22 38 Q32 46 42 38' fill='none' stroke='%231a1410' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <div class="badge" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="46" height="46">
+            <circle cx="32" cy="28" r="18" fill="#f3e2bd" stroke="#1a1410" stroke-width="4"/>
+            <circle cx="24" cy="26" r="3" fill="#1a1410"/>
+            <circle cx="40" cy="26" r="3" fill="#1a1410"/>
+            <path d="M22 36 Q32 44 42 36" fill="none" stroke="#1a1410" stroke-width="4" stroke-linecap="round"/>
+            <path d="M18 12 C26 4 44 6 48 18" fill="none" stroke="#c8322b" stroke-width="5" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <h1>Cuphead</h1>
+          <p>Dual Screen Companion</p>
+        </div>
+      </div>
+      <div class="chips" id="chips"></div>
+    </header>
+
+    <nav class="tabs" role="tablist" aria-label="Sections">
+      <button class="tab is-active" role="tab" data-tab="play">Play</button>
+      <button class="tab" role="tab" data-tab="isles">Isles</button>
+      <button class="tab" role="tab" data-tab="guide">Guide</button>
+    </nav>
+
+    <main>
+      <section class="panel is-active" id="panel-play" role="tabpanel"></section>
+      <section class="panel" id="panel-isles" role="tabpanel"></section>
+      <section class="panel" id="panel-guide" role="tabpanel"></section>
+    </main>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="guide-data.js"></script>
+  <script src="preview/demo-save.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

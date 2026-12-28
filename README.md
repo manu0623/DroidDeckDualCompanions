@@ -9,10 +9,15 @@ This repository holds my collection of DroidDeck companion apps. Each game has i
 | Game | Companion | What it does |
 | --- | --- | --- |
 | Batman: Arkham City | **[Arkham City Dual Screen](packages/arkham-city-dual-screen)** v1.0.0<br>Health, XP, upgrades, Riddler progress, real objective text, gadgets and a live map of Arkham City: street map, indoor drawings and Harley Quinn's Revenge DLC maps, with markers and waypoint marking. Tap to toggle Detective Mode or select a gadget. | [BmSDK AC](https://github.com/Team-BmSDK/BmSDK-AC) by Team-BmSDK (MIT), fetched from its official release, with a C# companion mod in `BmGame/Mods/arkham-dual-screen`. |
+| Cuphead | **[Cuphead Dual Screen](packages/cuphead-dual-screen)** v0.1.7<br>Live boss health and phases, Run 'n Gun progress, top-grade goals (time, HP, parries, Super meter, coins, pacifist), attempt timer and save slot. Guides for 25 bosses and 6 Run 'n Gun stages, with the live phase marked on the guide. | [BepInEx](https://github.com/BepInEx/BepInEx) 5.4.23.6, fetched from its official release, with a C# plugin in `BepInEx/plugins/CupheadLink`. |
 
 <img src="screenshots/arkham-city-dual-screen.png" width="420" alt="Arkham City on the top screen and the companion map on the bottom screen">
 
 Arkham City on the top screen and the companion map on the bottom screen of an AYN Thor, in the Harley Quinn's Revenge DLC.
+
+<img src="screenshots/cuphead-dual-screen.png" width="420" alt="Cuphead on the top screen and the companion boss guide on the bottom screen">
+
+Cagney Carnation on the top screen and the live boss guide on the bottom screen of an AYN Thor.
 
 ## Install on a dual-screen handheld
 
@@ -52,4 +57,5 @@ If you like these companions and want to support my work, visit my [Ko-fi page](
 ## Credits
 
 - [BmSDK AC](https://github.com/Team-BmSDK/BmSDK-AC) by Team-BmSDK, MIT licence. It is not bundled here; DroidDeck downloads it from its official release.
-- Batman: Arkham City is a trademark of DC Comics and Warner Bros. Entertainment. These companions are not affiliated with them or Rocksteady Studios.
+- [BepInEx](https://github.com/BepInEx/BepInEx) 5.4.23.6, LGPL-2.1 licence. It is not bundled here; DroidDeck downloads it from its official release.
+- Batman: Arkham City is a trademark of DC Comics and Warner Bros. Entertainment. Cuphead is a trademark of Studio MDHR Entertainment Inc. These companions are not affiliated with them, Rocksteady Studios or Studio MDHR.

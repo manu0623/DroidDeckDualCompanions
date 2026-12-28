@@ -21,6 +21,24 @@
       "sha256": "951c1e873ba0ab807517203f3dc36f95edb2469bf565a214d66d5580982f166d",
       "size": 982258,
       "screenshot": "screenshots/arkham-city-dual-screen.png"
+    },
+    {
+      "id": "cuphead-dual-screen",
+      "name": "Cuphead Dual Screen",
+      "version": "0.1.7",
+      "author": "DroidDeck (page and BepInEx plugin)",
+      "description": "Live boss health, phases, stage progress, top-grade goals (time, HP, parries, Super meter, coins, pacifist), attempt timer and save slot progress on the bottom screen. The screen follows the level type: boss fight or Run 'n Gun.",
+      "games": [
+        268910
+      ],
+      "gameNames": {
+        "268910": "Cuphead"
+      },
+      "permissions": [],
+      "url": "https://github.com/manu0623/DroidDeckDualCompanions/releases/download/cuphead-dual-screen-0.1.7/cuphead-dual-screen-0.1.7.ddcompanion",
+      "sha256": "977b9b0388f7e454ea7a05bcac0e8ed8df2f75a4ee6d344ab7eb6a6af952a3d9",
+      "size": 41696,
+      "screenshot": "screenshots/cuphead-dual-screen.png"
     }
   ]
 }
